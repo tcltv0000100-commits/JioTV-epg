@@ -16,247 +16,247 @@ HOURS_AHEAD = 24
 # ==============================
 
 CHANNELS_TEXT = """
-9x.jalwa.in http://billu.xyz/logos2/9x_jalwa.jpg
+9x.jalwa.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9X_Jalwa.png
 
-9x.jhakaas.in http://b1gchlogos.xyz/wp-content/uploads/2023/08/Zee-Bihar-Jharkhand.png
+9x.jhakaas.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9x_Jhakaas.png
 
-9xm.in http://billu.xyz/logos2/9Xm.jpg
+9xm.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9XM.png
 
-9x.tashan.in
+9x.tashan.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9X_Tashan.png
 
-aaj.tak.in http://b1gchlogos.xyz/wp-content/uploads/2023/08/Aaj-Tak-HD.png
+aaj.tak.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Aaj_Tak.png
 
-and.flix.hd.in http://billu.xyz/logos2/&flixhd.jpg
+and.flix.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Flix_HD.png
 
-and.pictures.hd.in http://billu.xyz/logos2/&pictureshd.jpg
+and.pictures.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Pictures_HD.png
 
 And.Prive.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Prive_HD.png
 
-and.tv.hd.in http://billu.xyz/logos2/&tvhd.jpg
+and.tv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_TV_HD.png
 
-and.xplorhd.in https://go4.pw/India/&explorer.png
+and.xplorhd.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDXPLOR_HD/images/LOGO_HD/LOGO_HD_image.png
 
-animal.planet.hd.world.in http://billu.xyz/logos2/animal_planethd.jpg
+animal.planet.hd.world.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Animal_Planet_HD.png
 
-b4u.kadak.in http://billu.xyz/logos2/b4u_kadak.jpg
+b4u.kadak.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png
 
-b4u.movies.in http://billu.xyz/logos2/b4u_movies.jpg
+b4u.movies.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Movies.png
 
-b4u.music.in http://billu.xyz/logos2/b4u_music.jpg
+b4u.music.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Music.png
 
-big.magic.in http://billu.xyz/logos2/zee_bigmagic.jpg
+big.magic.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Big_Magic.png
 
-cartoon.network.in http://billu.xyz/logos2/catoon_network_hd+.jpg
+cartoon.network.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Cartoon_Network_Hindi.png
 
-cn.hd+.english.in http://billu.xyz/logos2/catoon_network_hd+.jpg
+cn.hd+.english.in https://jiotv.catchup.cdn.jio.com/dare_images/images/CN_HD_English.png
 
-Colors.Cineplex.HD.in http://billu.xyz/logos2/colors_cineplexhd.jpg
+Colors.Cineplex.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Color_Cineplex_HD.png
 
-colors.cineplex.superhits.in http://billu.xyz/logos2/colors_cineplex.jpg
+colors.cineplex.superhits.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Rishtey_Cineplex.png
 
-colors.hd.in http://billu.xyz/logos2/colorshd.jpg
+colors.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_HD.png
 
-colors.infinity.hd.in http://billu.xyz/logos2/colors_infinityhd.jpg
+colors.infinity.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Infinity_HD.png
 
-colors.rishtey.in http://billu.xyz/logos2/colors_rishtey.jpg
+colors.rishtey.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Rishtey.png
 
-colors.super.in http://billu.xyz/logos2/colors_rishtey.jpg
+colors.super.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Super.png
 
-dangal.2.in http://billu.xyz/logos2/dangal2.jpg
+dangal.2.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL_2/images/LOGO_HD/image.png
 
-dangal.in http://billu.xyz/logos2/dangal.jpg
+dangal.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Dangal.png
 
-dd.sports.in http://billu.xyz/logos2/dd_sports.jpg
+dd.sports.in https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Sports.png
 
-dhoom.music.in
+dhoom.music.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png
 
-discovery.hd.world.in http://billu.xyz/logos2/discovery_worldhd.jpg
+discovery.hd.world.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_HD_World.png
 
-discovery.kids.in http://billu.xyz/logos2/discovery_kids.jpg
+discovery.kids.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Kids_2.png
 
-discovery.science.in
+discovery.science.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Science.png
 
-discovery.turbo.in
+discovery.turbo.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Turbo.png
 
-disney.channel.in http://b1gchlogos.xyz/wp-content/uploads/2023/08/Disney.png
+disney.channel.in https://jiotvimages.cdn.jio.com/dare_images/images/Disney_Channel.png
 
-disney.junior.in
+disney.junior.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR/images/LOGO_HD/image.png
 
-eurosports.hd.in
+eurosports.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png
 
-food.food.in http://billu.xyz/logos2/food_food.jpg
+food.food.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Food_Food.png
 
-history.tv18.hd.in http://billu.xyz/logos2/history_tv18.jpg
+history.tv18.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png
 
-hungama.in
+hungama.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HUNGAMA/images/LOGO_HD/image.png
 
-india.tv.in http://b1gchlogos.xyz/wp-content/uploads/2023/08/India-TV.png
+india.tv.in https://jiotv.catchup.cdn.jio.com/dare_images/images/India_TV.png
 
-Sony.Max.HD.in http://billu.xyz/logos2/sony_maxhd.jpg
+Sony.Max.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png
 
-mn+.hd.in http://billu.xyz/logos2/mn+moviedhd.jpg
+mn+.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/MNPLUS.png
 
-mnx.hd.in http://billu.xyz/logos2/mnx_hd.jpg
+mnx.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now2_HD.png
 
-movies.now.in
+movies.now.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png
 
-Movies.Now.HD.in http://billu.xyz/logos2/movies_nowhd.jpg
+Movies.Now.HD.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png
 
-mtv.hd.in http://billu.xyz/logos2/mtv+hd.jpg
+mtv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/MTV_HD_Plus.png
 
-mtv.in
+mtv.in https://jiotv.catchup.cdn.jio.com/dare_images/images/MTV.png
 
-nat.geo.wild.hd.in http://billu.xyz/logos2/nat_geo_wildhd.jpg
+nat.geo.wild.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Nat_Geo_Wild_HD.png
 
-national.geographic.hd.in http://billu.xyz/logos2/net_geo_hindihd.jpg
+national.geographic.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/National_Geographic_HD.png
 
-nick.hd+.in http://billu.xyz/logos2/nick+hd.jpg
+nick.hd+.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_HD_Plus.png
 
-nick.in http://billu.xyz/logos2/nickhd.jpg
+nick.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Hindi.png
 
-nick.jr.in http://billu.xyz/logos2/nick_jr.jpg
+nick.jr.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Junior.png
 
-pogo.in http://billu.xyz/logos2/pogo.jpg
+pogo.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Hindi.png
 
-romedy.now.in http://billu.xyz/logos2/romedy_nowhd.jpg
+romedy.now.in https://jiotvimages.cdn.jio.com/dare_images/images/Romedy_Now_HD.png
 
-sab.hd.in http://billu.xyz/logos2/sony_sabhd.jpg
+sab.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png
 
-set.hd.in http://billu.xyz/logos2/sony_tvhd.jpg
+set.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png
 
-showbox.in http://billu.xyz/logos2/showbox.jpg
+showbox.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png
 
-sonic.nickelodeon.in http://billu.xyz/logos2/nick_sonic.jpg
+sonic.nickelodeon.in https://jiotv.catchup.cdn.jio.com/dare_images/images/sonic_Hindi.png
 
-sony.bbc.earth.hd.in http://billu.xyz/logos2/sony_bbc_earthhd.jpg
+sony.bbc.earth.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png
 
-sony.max.1.in
+sony.max.1.in https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png
 
-sony.max.2.in http://billu.xyz/logos2/sony_max2.jpg
+sony.max.2.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png
 
-sony.pal.in http://billu.xyz/logos2/sony_pal.jpg
+sony.pal.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png
 
-sony.pix.hd.in http://billu.xyz/logos2/sony_pixhd.jpg
+sony.pix.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png
 
-sony.sab.in http://billu.xyz/logos2/sony_sabhd.jpg
+sony.sab.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB.png
 
-sony.sports.ten.1.hd.in http://billu.xyz/logos2/sony_ten1.jpg
+sony.sports.ten.1.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_HD.png
 
-sony.sports.ten.2.hd.in http://billu.xyz/logos2/sony_ten2.jpg
+sony.sports.ten.2.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten2_HD.png
 
-sony.sports.ten.3.hd.in http://billu.xyz/logos2/sony_ten3.jpg
+sony.sports.ten.3.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten3_HD.png
 
-sony.sports.ten.5.hd.in http://billu.xyz/logos2/sony_ten5.jpg
+sony.sports.ten.5.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Six_HD.png
 
-sony.wah.in http://billu.xyz/logos2/sony_wah.jpg
+sony.wah.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png
 
-sony.yay.in http://billu.xyz/logos2/sony_yay.jpg
+sony.yay.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Yay_Hindi.png
 
-star.bharat.hd.in http://billu.xyz/logos2/star_bharathd.jpg
+star.bharat.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Bharat_HD.png
 
-Star.Gold.2.HD.in http://billu.xyz/logos2/star_gold2.jpg
+Star.Gold.2.HD.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png
 
-star.gold.in http://billu.xyz/logos2/star_gold2.jpg
+star.gold.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold.png
 
-star.gold.hd.in http://billu.xyz/logos2/star_goldhd.jpg
+star.gold.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png
 
-star.gold.romance.in
+star.gold.romance.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Romance.png
 
-star.gold.select.hd.in
+star.gold.select.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png
 
-star.gold.thrills.in
+star.gold.thrills.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Thrills.png
 
-star.movies.hd.in http://billu.xyz/logos2/star_movieshd.jpg
+star.movies.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_HD.png
 
-star.movies.select.hd.in http://billu.xyz/logos2/star_movies_selecthd.jpg
+star.movies.select.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png
 
-star.plus.hd.in http://billu.xyz/logos2/star_plushd.jpg
+star.plus.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus_HD.png
 
-star.sports.1.hd.hindi.in
+star.sports.1.hd.hindi.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1.png
 
-star.sports.1.hd.in http://billu.xyz/logos2/star_sports1hd.jpg
+star.sports.1.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1.png
 
-star.sports.2.hd.in http://billu.xyz/logos2/star_sports2.jpg
+star.sports.2.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_2.png
 
-star.sports.2.hindi.hd.in http://billu.xyz/logos2/star_sports2.jpg
+star.sports.2.hindi.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Sports18_1_HD.png
 
-star.sports.3.in http://billu.xyz/logos2/star_sports_3.jpg
+star.sports.3.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png
 
-star.sports.first.in https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBjneDJZWkUzWhrFzbHfXwnynpigT-867HEA&s
+star.sports.first.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_FIRST/images/LOGO_HD/LOGO_HD_image.png
 
-star.sports.khel.in http://billu.xyz/logos2/sports18_khel.jpg
+star.sports.khel.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sports18_Khel.png
 
-star.sports.select.1.hd.in http://billu.xyz/logos2/star_sports_select_1hd.jpg
+star.sports.select.1.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_1.png
 
-star.sports.select.2.hd.in http://billu.xyz/logos2/star_sports_select2.jpg
+star.sports.select.2.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_2.png
 
-star.utsav.in http://billu.xyz/logos2/star_utsav.jpg
+star.utsav.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav.png
 
-star.utsav.movies.in
+star.utsav.movies.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png
 
-tlc.hd.in http://billu.xyz/logos2/tlc_hd.jpg
+tlc.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TLC_HD_World.png
 
-Travelxp.HD.in http://b1gchlogos.xyz/wp-content/uploads/2023/08/TravelXP4K.png
+Travelxp.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_HD.png
 
-tv9.kannada.in
+tv9.kannada.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Karnataka.png
 
-tv9.marathi.in
+tv9.marathi.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Maharashtra.png
 
-zee.action.in http://billu.xyz/logos2/zee_action.jpg
+zee.action.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Action.png
 
-zee.anmol.cinema.2.in
+zee.anmol.cinema.2.in https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Ganga.png
 
-zee.anmol.cinema.in http://billu.xyz/logos2/zee_anmolcinema.jpg
+zee.anmol.cinema.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Anmol_Cinema.png
 
-zee.anmol.in http://billu.xyz/logos2/zee_anmol.jpg
+zee.anmol.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Anmol.png
 
-zee.bollywood.in http://billu.xyz/logos2/zee_bollywood.jpg
+zee.bollywood.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Classic.png
 
-zee.cinema.hd.in http://billu.xyz/logos2/zee_cinema.jpg
+zee.cinema.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png
 
-zee.classic.in http://billu.xyz/logos2/zee_classic.jpg
+zee.classic.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Classic_SD.png
 
-zee.tv.hd.in http://billu.xyz/logos2/zee_tvhd.jpg
+zee.tv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_TV_HD.png
 
-zing.in http://billu.xyz/logos2/zing.jpg
+zing.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zing.png
 
-zoom.in http://billu.xyz/logos2/zoom.jpg
+zoom.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png
 
-skysp.cricket.in
+skysp.cricket.in https://media.info/i/lf/0/1507600280/1134.png
 
-astro.cricket.in http://billu.xyz/logos2/astro_cricket.jpg
+astro.cricket.in https://i.ibb.co/TgcnKsz/Astro-Cricket.png
 
-Astro.Cricket.my
+Astro.Cricket.my https://i.ibb.co/TgcnKsz/Astro-Cricket.png
 
-foxcricket.in
+foxcricket.in https://upload.wikimedia.org/wikipedia/en/f/f4/Fox_Cricket_Logo.png
 
-willow.cricket.hd.in http://billu.xyz/logos2/willowhd.jpg
+willow.cricket.hd.in https://static.epg.best/us/WillowCricket.us.png
 
-willow.xtra.in http://billu.xyz/logos2/willowxtra.jpg
+willow.xtra.in https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-xtra-us.png
 
 supersport.school.hd.in http://billu.xyz/logos2/supersports_cricket.jpg
 
-mastiii.in http://billu.xyz/logos2/mastiii.jpg
+mastiii.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Mastiii.png
 
-music.india.in http://billu.xyz/logos2/music_india.jpg
+music.india.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png
 
-baby.tv.english.(gb,en).in http://billu.xyz/logos2/baby_tvhd.jpg
+baby.tv.english.(gb,en).in https://upload.wikimedia.org/wikipedia/pt/c/ca/Baby_TV.png
 
 star.life.in https://upload.wikimedia.org/wikipedia/commons/6/63/Star_Life_%28India%29.svg
 
-the.q.india.in http://billu.xyz/logos2/the_q.jpg
+the.q.india.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TheQIndia.png
 
-goldmines.in http://billu.xyz/logos2/goldmines.jpg
+goldmines.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png
 
-haryana.beats.in https://mym2e.fun/images/pJALEGYQDgwbUdRmcM-QRYikR-k2jDWt-xcbL2zgSTAqjv56J5E-3muEdNejl7UxxhhbsH87JYFl2k-RrMmzbg.jpeg
+haryana.beats.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Haryana_Beats.png
 
-vh1.hd.in https://mym2e.fun/images/pJALEGYQDgwbUdRmcM-QRYikR-k2jDWt-xcbL2zgSTAqjv56J5E-3muEdNejl7UxxhhbsH87JYFl2k-RrMmzbg.jpeg
+vh1.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/VH1_HD.png
 
-bollywood.hd.in https://s1.vcdn.biz/static/f/5512601881/image.jpg
+bollywood.hd.in https://i.imgur.com/scDKOLS.png
 
-sports.18.2.in http://billu.xyz/logos2/sports18_khel.jpg
+sports.18.2.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sports18_Khel.png
 
-Sky.Sports.Cricket.HD.ie
+Sky.Sports.Cricket.HD.ie https://media.info/i/lf/0/1507600280/1134.png
 """
 
 # ==============================
