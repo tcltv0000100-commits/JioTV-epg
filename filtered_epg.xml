@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="filtered_epg" date="20261227140836 +0000">
+<tv generator-info-name="filtered_epg" date="20261227142351 +0000">
   <channel id="Star.Life.al">
     <display-name lang="sq">Star Life</display-name>
     <url>http://www.ipko.com</url>
@@ -805,14 +805,6 @@
     <url>http://www.dstv.com</url>
     <icon src="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" />
   </channel>
-  <programme start="20261227135000 +0000" stop="20261227141500 +0000" channel="Star.Life.al">
-    <title lang="sq">S4E9 - Të Gjithë Cmënden pas Rejmondit</title>
-    <desc lang="sq">Rei Barone i ka të gjitha në jetë: një familje të madhe, një punë të mirë dhe një shtëpi të bukur. Problemi i vetëm i tij janë prindërit dhe vëllai i tij xheloz, të cilët jetojnë në anën tjetër të rrugës. Telashet nuk kanë të sosur në këtë familje të madhe, por Reimondi ka mësuar si t’i përballojë ato.</desc>
-    <date>1996</date>
-    <category lang="sq">Humoristik</category>
-    <category lang="sq">Serial</category>
-    <icon src="https://vimg.ipko.tv/mtcms/3a/7/7/3a77adb0-67b3-4c6a-a088-4b44831177a1.jpg" />
-  </programme>
   <programme start="20261227141500 +0000" stop="20261227144500 +0000" channel="Star.Life.al">
     <title lang="sq">S4E10 - Të Gjithë Cmënden pas Rejmondit</title>
     <desc lang="sq">Rei Barone i ka të gjitha në jetë: një familje të madhe, një punë të mirë dhe një shtëpi të bukur. Problemi i vetëm i tij janë prindërit dhe vëllai i tij xheloz, të cilët jetojnë në anën tjetër të rrugës. Telashet nuk kanë të sosur në këtë familje të madhe, por Reimondi ka mësuar si t’i përballojë ato.</desc>
@@ -1073,6 +1065,13 @@
     <category lang="sq">Serial</category>
     <icon src="https://vimg.ipko.tv/mtcms/b9/0/e/b90e41a0-bb4b-4c7b-bc3c-3c116e8f6db8.jpg" />
   </programme>
+  <programme start="20261228142000 +0000" stop="20261228151000 +0000" channel="Star.Life.al">
+    <title lang="sq">S2E6 - High Potential</title>
+    <date>2025</date>
+    <category lang="sq">Dramë</category>
+    <category lang="sq">Serial</category>
+    <icon src="https://vimg.ipko.tv/mtcms/4d/2/a/4d2ac82d-94d7-40d1-b2c4-de11bbb2cf19.jpg" />
+  </programme>
   <programme start="20261227212000 +0800" stop="20261228013000 +0800" channel="FoxCricket.au">
     <title lang="en">LIVE: T20I - IND v SRI Game 3</title>
     <desc lang="en">IND v SRI Game 3. India wrap up their 2026 international calendar in Pune as they battle Sri Lanka in the 3rd T20I finale.</desc>
@@ -1312,16 +1311,6 @@
     <rating system="AU">
       <value>NC</value>
     </rating>
-  </programme>
-  <programme channel="Discovery.Science.hk" start="20261227135500 +0000" stop="20261227141700 +0000">
-    <title lang="en">Funny Or Die's High Science</title>
-    <sub-title lang="en">A Trip To The Moon</sub-title>
-    <desc lang="en">Matt and Zack get blasted into space to uncover the truth about the moon.</desc>
-    <date>2023</date>
-    <category lang="en">Factual Entertainment</category>
-    <category lang="en">Science</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch211_160_115" />
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
   <programme channel="Discovery.Science.hk" start="20261227141700 +0000" stop="20261227144100 +0000">
     <title lang="en">Funny Or Die's High Science</title>
@@ -1848,18 +1837,6 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch211_160_115" />
     <episode-num system="onscreen">S7 E7</episode-num>
   </programme>
-  <programme channel="Cartoon.Network.hk" start="20261227134500 +0000" stop="20261227141500 +0000">
-    <title lang="en">Ninjago: Dragons Rising</title>
-    <sub-title lang="en">The Great Zane Robbery</sub-title>
-    <desc lang="en">Zane's search for Arin leads to an old friend but lands him in the middle of the Forbidden Five's hunt for the Prismatic Blades.</desc>
-    <category lang="en">Kids</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch443_160_115" />
-    <episode-num system="onscreen">S3 E304</episode-num>
-    <rating system="MPAA">
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme channel="Cartoon.Network.hk" start="20261227141500 +0000" stop="20261227144500 +0000">
     <title lang="en">My Adventures With Superman</title>
     <sub-title lang="en">Zero Day: Part Two</sub-title>
@@ -2274,6 +2251,18 @@
     <category lang="en">Others</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch443_160_115" />
     <episode-num system="onscreen">S3 E306</episode-num>
+    <rating system="MPAA">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Cartoon.Network.hk" start="20261228141500 +0000" stop="20261228144500 +0000">
+    <title lang="en">Adventure Time: Side Quests</title>
+    <sub-title lang="en">Bros &amp; Arrows/Dandy Bug</sub-title>
+    <desc lang="en">Finn enters a crossbow tournament to prove his manliness, while Jake wrestles with telling him he's actually terrible at it.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Others</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch443_160_115" />
+    <episode-num system="onscreen">S1 E11</episode-num>
     <rating system="MPAA">
       <value>PG</value>
     </rating>
@@ -9458,14 +9447,6 @@
     <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/56596f7c4d5e4fa10eff221d7ab66fc0.jpg" />
     <premiere />
   </programme>
-  <programme start="20261227190000 +0530" stop="20261227194000 +0530" channel="Discovery.HD.World.in">
-    <title lang="en-GB">Horlicks Super Factory</title>
-    <desc lang="en-GB">Horlicks Super Factory.</desc>
-    <category lang="en-GB">178</category>
-    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6944136711855acb370c9cd5bdf4399a.jpg" />
-    <episode-num system="onscreen">E1</episode-num>
-    <premiere />
-  </programme>
   <programme start="20261227194000 +0530" stop="20261227201000 +0530" channel="Discovery.HD.World.in">
     <title lang="en-GB">Man Eats Wild</title>
     <desc lang="en-GB">Mario Kalpou's passion for harvesting wild food through hunting and fishing leads him to some of the most extreme environments on the planet.</desc>
@@ -11322,17 +11303,6 @@
     <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/341a1c5544b4b50ec322b133c7c68b61.jpg" />
     <premiere />
   </programme>
-  <programme start="20261227180900 +0530" stop="20261227194800 +0530" channel="MNX.HD.in">
-    <title lang="en-GB">Tom \u0026 Jerry</title>
-    <desc lang="en-GB">Jerry, a mischievous mouse, takes refuge in a fancy hotel that is set to host a wedding. In order to get rid of him, one of the event planners hires Jerry's feline rival, Tom.</desc>
-    <credits>
-      <director>Kevin Costello</director>
-      <actor>Chloë Grace Moretz (Kayla),Michael Peña (Terence),Jordan Bolger (Cameron),Rob Delaney (Mr Dubros),Patsy Ferran (Joy the Bell Girl),Pallavi Sharda (Preeta),Colin Jost (Ben),Somi De Souza (Mrs Mehta),Ajay Chhabra (Mr Mehta),Patrick Poletti (Mr. Jacobson Snr),Janis Ahern (Mrs. Jacobson),Ken Jeong (Chef Jackie),Camilla Arfwedson (Linda Perrybottom),Joe Bone (Animal Control Officer),Edward Judge (Leo the Sous Chef),Brian Bovell (Annoyed Vendor),David Nolan (Passing Father),Jude Coward Nicoll (Passing Child),Christina Chong (Lola),Daniel Adegboyega (Gavin the Doorman),Craig Stein (Job Hopper Supervisor),Edward Dogliani (Elephant Trainer),Paolo Bonolis (Wedding Guest),Haley Bishop (Person in Park),Norma Butikofer (Commuter),Kerri McLean (News Reporter),Sophie Holland (TV Announcer),Scott Coker (Limo Driver),Josselyn Ospina-Escobar (Carriage Riding Kid),Marc Wesley DeHaney (Commuter),Joseph Begley (Workman),Joe Buck (Joe Buck),Bobby Cannavale (Spike),Nicky Jam (Butch),Joey Wells (Lightning),Harry Ratchford (Topsy),Will Spank Horton (Ash),Na'im Lynn (Meathead),Lil Rel Howery (Angel/Devil Tom),Utkarsh Ambudkar (Real Estate Rat),Tim Story (Pigeon Announcer)</actor>
-    </credits>
-    <category lang="en-GB">177</category>
-    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/dd2e59bcb660a622fe7d05ba5267f7a4.jpg" />
-    <premiere />
-  </programme>
   <programme start="20261227194800 +0530" stop="20261227210000 +0530" channel="MNX.HD.in">
     <title lang="en-GB">Piranha 3D</title>
     <desc lang="en-GB">An earthquake cracks open the bottom of a lake, releasing a prehistoric species of piranha. As sinister events unfold due to the flesh-eating fish, a group of strangers teams up to stop the bloodbath.</desc>
@@ -12577,6 +12547,14 @@
     <desc lang="en-GB">Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
     <category lang="en-GB">181</category>
     <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7c15c5668b56b72a827a93be0c00c1e3.jpg" />
+    <premiere />
+  </programme>
+  <programme start="20261228194500 +0530" stop="20261228201500 +0530" channel="Star.Sports.2.Hindi.HD.in">
+    <title lang="en-GB">Top Knocks</title>
+    <desc lang="en-GB">Top Knocks.</desc>
+    <category lang="en-GB">178</category>
+    <category lang="en-GB">181</category>
+    <icon src="http://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8a9beecc7b481bba8b3f612423221a9d.jpg" />
     <premiere />
   </programme>
   <programme start="20261227193000 +0530" stop="20261227210000 +0530" channel="Star.Sports.Khel.in">
@@ -16605,25 +16583,6 @@
     <category lang="en">Educational</category>
     <icon src="https://dtli.tmsimg.com/assets/p7876841_b_h9_ap.jpg?lock=880x660" />
   </programme>
-  <programme channel="SONY.MAX.1.in" start="20261227175200 +0530" stop="20261227195000 +0530">
-    <title lang="en">Diljala Aashiq</title>
-    <desc lang="en">A happy-go-lucky radio jockey falls for a man in a very unusual way. However, they must overcome many obstacles, including their different perspectives on life, to be together.</desc>
-    <credits>
-      <actor>Surekha Vani</actor>
-      <actor>Tanikella Bharani</actor>
-      <actor>Chevella Ravi</actor>
-      <actor>Tamannaah Bhatia</actor>
-      <actor>Kalyani</actor>
-      <actor>Nandamuri Kalyanram</actor>
-      <actor>Posani Krishna Murali</actor>
-      <actor>Vennela Kishore</actor>
-      <director>Jayendra</director>
-      <producer>Manish Shah</producer>
-    </credits>
-    <category lang="en">Romance</category>
-    <category lang="en">Drama</category>
-    <icon src="https://dtli.tmsimg.com/assets/p22847759_v_h9_aa.jpg?lock=880x660" />
-  </programme>
   <programme channel="SONY.MAX.1.in" start="20261227195000 +0530" stop="20261227224600 +0530">
     <title lang="en">K.G.F: Chapter 1</title>
     <desc lang="en">Rocky, a young man, seeks power and wealth in order to fulfil a promise to his dying mother. His quest takes him to Mumbai, where he gets involved with the notorious gold mafia.</desc>
@@ -16712,21 +16671,6 @@
     <desc lang="en">Bringing the best in cinema.</desc>
     <category lang="en">Drama</category>
     <icon src="https://dtli.tmsimg.com/assets/p34284729_b_h9_ab.jpg?lock=880x660" />
-  </programme>
-  <programme channel="SONY.MAX.2.in" start="20261227164800 +0530" stop="20261227195000 +0530">
-    <title lang="en">Sheshnaag</title>
-    <desc lang="en">Pritam and Banu, two shape-shifting snakes in human form, seek protection from a young man when an evil priest tries to hunt them down and use them in a ritual for wealth and immortality.</desc>
-    <credits>
-      <actor>Anupam Kher</actor>
-      <actor>Rishi Kapoor</actor>
-      <actor>Rekha</actor>
-      <actor>Jeetendra</actor>
-      <actor>Mandakini</actor>
-      <actor>Madhavi</actor>
-      <director>K.R. Reddy</director>
-    </credits>
-    <category lang="en">Fantasy</category>
-    <icon src="https://dtli.tmsimg.com/assets/p8408222_v_h9_aa.jpg?lock=880x660" />
   </programme>
   <programme channel="SONY.MAX.2.in" start="20261227195000 +0530" stop="20261227230400 +0530">
     <title lang="en">Har Dil Jo Pyar Karega</title>
@@ -19454,31 +19398,6 @@
     <category lang="en">Cricket</category>
     <icon src="https://dtli.tmsimg.com/assets/p25737921_b_h9_aa.jpg?lock=880x660" />
   </programme>
-  <programme channel="SONY.WAH.in" start="20261227185300 +0530" stop="20261227194800 +0530">
-    <title lang="en">CID</title>
-    <desc lang="en">During the premiere of Abbas-Mastan's film 'Machine', an unknown man is brutally shot dead. The CID is left baffled when no one recognises the man.</desc>
-    <credits>
-      <actor>Aditya Srivastava</actor>
-      <actor>Shraddha Musale</actor>
-      <actor>Narendra Gupta</actor>
-      <actor>Dayanand Shetty</actor>
-      <actor>Shivaji Satam</actor>
-      <actor>Dinesh Phadnis</actor>
-      <director>Siba Mishra</director>
-      <director>Udayan Pradeep Shukla</director>
-      <director>Santosh Shetty</director>
-      <director>Salil Singh</director>
-      <director>Suleman Quadri</director>
-      <director>Christabelle D'souza</director>
-      <director>Brijendra Pal Singh</director>
-      <producer>Pradeep Uppoor</producer>
-      <producer>Brijendra Pal Singh</producer>
-    </credits>
-    <category lang="en">Crime drama</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://dtli.tmsimg.com/assets/p11843616_b_h9_ad.jpg?lock=880x660" />
-    <episode-num system="onscreen">S1 E1414</episode-num>
-  </programme>
   <programme channel="SONY.WAH.in" start="20261227194800 +0530" stop="20261227205200 +0530">
     <title lang="en">CID</title>
     <desc lang="en">When producer Sohan gets killed, famous actor Shanaaya's fingerprints are found at the crime scene. Later, when the CID team investigates, they learn that Shanaaya was not present at the crime scene.</desc>
@@ -19968,33 +19887,6 @@
     <category lang="en">Drama</category>
     <icon src="https://dtli.tmsimg.com/assets/p13484502_b_h9_aa.jpg?lock=880x660" />
     <episode-num system="onscreen">S1 E66</episode-num>
-  </programme>
-  <programme channel="STAR.GOLD.in" start="20261227164600 +0530" stop="20261227195000 +0530">
-    <title lang="en">Laxmii</title>
-    <desc lang="en">Asif's belief in logic is shattered when supernatural forces take over his house.</desc>
-    <credits>
-      <actor>Ashwini Kalsekar</actor>
-      <actor>Sharad Kelkar</actor>
-      <actor>Rajesh Dubeay</actor>
-      <actor>Vijay Jasper</actor>
-      <actor>Mir Sarwar</actor>
-      <actor>Prachee Shah Paandya</actor>
-      <actor>Kiara Advani</actor>
-      <actor>Ayesha Raza Mishra</actor>
-      <actor>Tarun Arora</actor>
-      <actor>Adhvik Mahajan</actor>
-      <actor>Vinita Joshi</actor>
-      <actor>Rajesh Sharma</actor>
-      <actor>Arun Shekhar</actor>
-      <actor>Manu Rishi Chadda</actor>
-      <actor>Akshay Kumar</actor>
-      <director>Raghava Lawrence</director>
-      <producer>Tusshar Kapoor</producer>
-      <producer>Shabinaa Khan</producer>
-    </credits>
-    <category lang="en">Horror</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtli.tmsimg.com/assets/p19713592_v_h9_aa.jpg?lock=880x660" />
   </programme>
   <programme channel="STAR.GOLD.in" start="20261227195000 +0530" stop="20261227230700 +0530">
     <title lang="en">Jolly LLB 3</title>
@@ -22652,13 +22544,6 @@
     <category lang="en">Soccer</category>
     <icon src="https://dtli.tmsimg.com/assets/p18771049_b_h9_af.jpg?lock=880x660" />
   </programme>
-  <programme channel="STAR.SPORTS.SELECT.2.HD.in" start="20261227193000 +0530" stop="20261227194500 +0530">
-    <title lang="en">Leeds United vs. Manchester United; Premier League Highlights</title>
-    <desc lang="en">Highlights of the matches played during the Premier League, a top-tier English football tournament, wherein professional clubs compete to win.</desc>
-    <category lang="en">Sports related</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://dtli.tmsimg.com/assets/p18771049_b_h9_af.jpg?lock=880x660" />
-  </programme>
   <programme channel="STAR.SPORTS.SELECT.2.HD.in" start="20261227194500 +0530" stop="20261227200000 +0530">
     <title lang="en">Manchester United vs. Tottenham Hotspur; Premier League Highlights</title>
     <desc lang="en">Highlights of the matches played during the Premier League, a top-tier English football tournament, wherein professional clubs compete to win.</desc>
@@ -23388,48 +23273,6 @@
     <desc lang="en">A comprehensive compilation featuring various popular soundtracks by renowned artists and musicians is played back-to-back.</desc>
     <category lang="en">Music</category>
     <icon src="https://dtli.tmsimg.com/assets/p22221173_b_h9_aa.jpg?lock=880x660" />
-  </programme>
-  <programme channel="Sony.yay.in" start="20261227193300 +0530" stop="20261227194000 +0530">
-    <title lang="en">Shin Chan</title>
-    <desc lang="en">When it begins to rain torrentially, Misae quickly moves the clothes to the first floor but forgets to close a tap which leads to flooding.</desc>
-    <credits>
-      <actor>Detlef Bierstedt</actor>
-      <actor>Christin Marquitan</actor>
-      <actor>Arianne Borbach</actor>
-      <actor>Susanne Geier</actor>
-      <actor>Bernhard VÃ¶lger</actor>
-      <actor>Tanja Geke</actor>
-      <actor>Cathlen Gawlich</actor>
-      <actor>Anja Rybiczka</actor>
-      <actor>Eva-Maria Werth</actor>
-      <actor>Bernd Schramm</actor>
-      <director>Mitsuru Hongo</director>
-    </credits>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtli.tmsimg.com/assets/p26316173_b_h9_ac.jpg?lock=880x660" />
-    <episode-num system="onscreen">S1 E65</episode-num>
-  </programme>
-  <programme channel="Sony.yay.in" start="20261227194000 +0530" stop="20261227194700 +0530">
-    <title lang="en">Shin Chan</title>
-    <desc lang="en">Shin-chan, a mischievous five-year-old, constantly disrupts the lives of those around him with his childish antics, generating humorous chaos and exasperation.</desc>
-    <credits>
-      <actor>Detlef Bierstedt</actor>
-      <actor>Christin Marquitan</actor>
-      <actor>Arianne Borbach</actor>
-      <actor>Susanne Geier</actor>
-      <actor>Bernhard VÃ¶lger</actor>
-      <actor>Tanja Geke</actor>
-      <actor>Cathlen Gawlich</actor>
-      <actor>Anja Rybiczka</actor>
-      <actor>Eva-Maria Werth</actor>
-      <actor>Bernd Schramm</actor>
-      <director>Mitsuru Hongo</director>
-    </credits>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtli.tmsimg.com/assets/p26316173_b_h9_ac.jpg?lock=880x660" />
-    <episode-num system="onscreen">S1 E663</episode-num>
   </programme>
   <programme channel="Sony.yay.in" start="20261227194700 +0530" stop="20261227195400 +0530">
     <title lang="en">Shin Chan</title>
@@ -30767,12 +30610,6 @@
     <category lang="en">Sports related</category>
     <icon src="https://dtli.tmsimg.com/assets/p31354196_b_h9_ab.jpg?lock=880x660" />
   </programme>
-  <programme channel="DISCOVERY.HD.WORLD.in" start="20261227190000 +0530" stop="20261227194000 +0530">
-    <title lang="en">Horlicks Super Factory</title>
-    <category lang="en">Documentary</category>
-    <icon src="https://dtli.tmsimg.com/assets/p34849975_b_h9_aa.jpg?lock=880x660" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
   <programme channel="DISCOVERY.HD.WORLD.in" start="20261227194000 +0530" stop="20261227201000 +0530">
     <title lang="en">Poisoned in the Amazon; Man Eats Wild</title>
     <desc lang="en">Mario Kalpou's passion for harvesting wild food through hunting and fishing leads him to some of the most extreme environments on the planet.</desc>
@@ -34301,12 +34138,6 @@
     <category lang="en">Animals</category>
     <icon src="https://dtli.tmsimg.com/assets/p14802034_b_h9_ap.jpg?lock=880x660" />
   </programme>
-  <programme channel="NATIONAL.GEOGRAPHIC.HD.in" start="20261227190000 +0530" stop="20261227194800 +0530">
-    <title lang="en">Super Airports</title>
-    <desc lang="en">A storm hits Toronto, crew races to clear snow and move a Boeing before chaos hits.</desc>
-    <category lang="en">News</category>
-    <icon src="https://dtli.tmsimg.com/assets/p34973726_b_h9_aa.jpg?lock=880x660" />
-  </programme>
   <programme channel="NATIONAL.GEOGRAPHIC.HD.in" start="20261227194800 +0530" stop="20261227204400 +0530">
     <title lang="en">David Blaine Do Not Attempt</title>
     <desc lang="en">Meeting a vibrant group of daredevils in Brazil gives David the courage to capture adventurous moments of passion and spontaneity.</desc>
@@ -35260,20 +35091,6 @@
     <category lang="pl">magazyn turystyczny</category>
     <episode-num system="onscreen">E6</episode-num>
   </programme>
-  <programme channel="NICK.pl" start="20261227075000 -0600" stop="20261227081500 -0600">
-    <title lang="pl">SpongeBob Schwammkopf 17</title>
-    <title lang="xx">SpongeBob SquarePants: Home Away from Home / SpongeBob SpareParts</title>
-    <sub-title lang="pl">Trautes Heim, Glück allein / SpongeBob Schwammbauteile</sub-title>
-    <desc lang="pl">SpongeBob Schwammkopf wohnt mit seiner Schnecke Gary in der Unterwasserstadt Bikini Bottom in einer Zwei-Zimmer-Ananas und arbeitet als Krabbenburgerbrater im Fastfood-Restaurant 'Krosse Krabbe', wo Mr. Krabs sein Chef ist. Neben dem Schwammkopf ist SpongeBobs Markenzeichen die eckige Quadrathose. Seine Freunde sind Tintenfisch Thaddäus, Eichhorn Sandy und Seestern Patrick. Sein Feind ist der fiese Plankton, der an das Geheimrezept der Krabbenburger und die Weltherrschaft gelangen will. Die Serie basiert auf wahren Begebenheiten. Nun, zumindest ist ihr Erfinder Stephen Hillenburg ausgebildeter Meeresbiologe, er müsste also wissen, wie es da unten zugeht.</desc>
-    <credits>
-      <director>Michelle Bryan</director>
-      <director>Sherm Cohen</director>
-      <director>Ian Vazquez</director>
-    </credits>
-    <date>2026</date>
-    <category lang="pl">Zeichentrickserie</category>
-    <episode-num system="onscreen">E3</episode-num>
-  </programme>
   <programme channel="NICK.pl" start="20261227081500 -0600" stop="20261227084000 -0600">
     <title lang="pl">SpongeBob Schwammkopf 17</title>
     <title lang="xx">SpongeBob SquarePants: Plankton's Squeeze Play / How the West Was Dumb</title>
@@ -35998,6 +35815,19 @@
     <category lang="pl">Zeichentrickserie</category>
     <episode-num system="onscreen">E9</episode-num>
   </programme>
+  <programme channel="NICK.pl" start="20261228082000 -0600" stop="20261228084500 -0600">
+    <title lang="pl">SpongeBob Schwammkopf 11</title>
+    <title lang="xx">SpongeBob SquarePants: Cuddle E. Hugs/Pat the Horse</title>
+    <sub-title lang="pl">Der krasse Kuschel-Kumpel / Patrick, das Pferd</sub-title>
+    <desc lang="pl">SpongeBob Schwammkopf wohnt mit seiner Schnecke Gary in der Unterwasserstadt Bikini Bottom in einer Zwei-Zimmer-Ananas und arbeitet als Krabbenburgerbrater im Fastfood-Restaurant 'Krosse Krabbe', wo Mr. Krabs sein Chef ist. Neben dem Schwammkopf ist SpongeBobs Markenzeichen die eckige Quadrathose. Seine Freunde sind Tintenfisch Thaddäus, Eichhorn Sandy und Seestern Patrick. Sein Feind ist der fiese Plankton, der an das Geheimrezept der Krabbenburger und die Weltherrschaft gelangen will. Die Serie basiert auf wahren Begebenheiten. Nun, zumindest ist ihr Erfinder Stephen Hillenburg ausgebildeter Meeresbiologe, er müsste also wissen, wie es da unten zugeht.</desc>
+    <credits>
+      <director>Dave Cunningham</director>
+      <director>Adam Paloian</director>
+    </credits>
+    <date>2017</date>
+    <category lang="pl">Zeichentrickserie</category>
+    <episode-num system="onscreen">E10</episode-num>
+  </programme>
   <programme channel="National.Geographic.HD.pl" start="20261227080000 -0600" stop="20261227090000 -0600">
     <title lang="pl">Egipt: Miejsce pełne tajemnic</title>
     <title lang="xx">Lost Treasures of Egypt: Season 6</title>
@@ -36466,26 +36296,6 @@
     <category lang="pl">serial dokumentalny</category>
     <episode-num system="onscreen">S5</episode-num>
   </programme>
-  <programme channel="Bollywood.HD.pl" start="20261227050500 -0600" stop="20261227081000 -0600">
-    <title lang="pl">Prosto z serca</title>
-    <title lang="xx">Hum Dil De Chuke Sanam</title>
-    <desc lang="pl">Artysta Sameer (Salman Khan) przybywa z Włoch do Indii, chcąc uczyć się śpiewu od jednego z najlepszych wokalistów, Pandita Darbara. Aspirujący muzyk zakochuje się w córce swojego nauczyciela.</desc>
-    <credits>
-      <actor>Nandini - Aishwarya Rai</actor>
-      <actor>Sameer - Salman Khan</actor>
-      <actor>Vanraj - Ajay Devgn</actor>
-      <actor>Dadi - Zohra Sehgal</actor>
-      <actor>Pundit Darbar - Vikram Gokhale</actor>
-      <actor>Amrita - Smita Jaykar</actor>
-      <actor>Kamna Pui - Rekha Rao</actor>
-      <actor>Vikramjeet - Rajeev Verma</actor>
-      <actor>Bhairav - Kenneth Desai</actor>
-      <actor>Vitthal Kaka - Ghanshyam Nayak</actor>
-      <director>Sanjay Leela Bhansali</director>
-    </credits>
-    <date>1999</date>
-    <category lang="pl">melodramat</category>
-  </programme>
   <programme channel="Bollywood.HD.pl" start="20261227081000 -0600" stop="20261227110500 -0600">
     <title lang="pl">Wszyscy razem</title>
     <title lang="xx">Hum Saath-Saath Hain: We Stand United</title>
@@ -36676,15 +36486,6 @@
     </credits>
     <date>2007</date>
     <category lang="pl">dramat biograficzny</category>
-  </programme>
-  <programme channel="Cartoon.Network.pl" start="20261227080000 -0600" stop="20261227081500 -0600">
-    <title lang="pl">Niesamowity świat Gumballa 5</title>
-    <title lang="xx">The Amazing World of Gumball 5</title>
-    <sub-title lang="pl">Dieta</sub-title>
-    <desc lang="pl">12-letni niebieski kot Gumball i jego rodzina żyją w sympatycznym miasteczku, które zamieszkuje pełno kolorowych i niezwykłych postaci. Gumball zawsze znajduje się w centrum wszystkich wydarzeń.</desc>
-    <date>2017</date>
-    <category lang="pl">serial animowany</category>
-    <episode-num system="onscreen">S5E24</episode-num>
   </programme>
   <programme channel="Cartoon.Network.pl" start="20261227081500 -0600" stop="20261227082500 -0600">
     <title lang="pl">Niesamowity świat Gumballa 5</title>
@@ -37877,6 +37678,15 @@
     <category lang="pl">serial animowany</category>
     <episode-num system="onscreen">S6E5</episode-num>
   </programme>
+  <programme channel="Cartoon.Network.pl" start="20261228081500 -0600" stop="20261228082500 -0600">
+    <title lang="pl">Niesamowity świat Gumballa 6</title>
+    <title lang="xx">The Amazing World of Gumball 6</title>
+    <sub-title lang="pl">Lenistwo</sub-title>
+    <desc lang="pl">Przygody niebieskiego kota, mieszkańca amerykańskiego miasteczka Elmore. Nastoletni Gumball Watterson często płata figle swoim bliskim. Towarzyszą mu m.in. siostra Gumballa i króliczka Anais.</desc>
+    <date>2018</date>
+    <category lang="pl">serial animowany</category>
+    <episode-num system="onscreen">S6E4</episode-num>
+  </programme>
   <programme channel="Discovery.Science.pl" start="20261227080000 -0600" stop="20261227090000 -0600">
     <title lang="pl">Czy jest z nami inżynier</title>
     <title lang="xx">Incredible Engineering Blunders: Fixed</title>
@@ -38852,15 +38662,6 @@
     <category lang="pl">serial animowany</category>
     <episode-num system="onscreen">S1E10</episode-num>
   </programme>
-  <programme channel="Disney.Channel.pl" start="20261227074500 -0600" stop="20261227081500 -0600">
-    <title lang="pl">Greenowie w wielkim mieście 4</title>
-    <title lang="xx">Big City Greens</title>
-    <sub-title lang="pl">Zemsta Chipa</sub-title>
-    <desc lang="pl">Dalsze perypetie Świerszczu Greena - ciekawego świata, pełnego optymizmu i energii chłopca. Jego rodzina - ojciec Bill, babcia Alice i siostra Tilly - przeprowadzili się z farmy do wielkiego miasta.</desc>
-    <date>2023</date>
-    <category lang="pl">serial animowany</category>
-    <episode-num system="onscreen">S4E101</episode-num>
-  </programme>
   <programme channel="Disney.Channel.pl" start="20261227081500 -0600" stop="20261227084500 -0600">
     <title lang="pl">Greenowie w wielkim mieście 4</title>
     <title lang="xx">Big City Greens</title>
@@ -39539,6 +39340,15 @@
     <date>2021</date>
     <category lang="pl">serial animowany</category>
     <episode-num system="onscreen">S3E65</episode-num>
+  </programme>
+  <programme channel="Disney.Channel.pl" start="20261228082000 -0600" stop="20261228084500 -0600">
+    <title lang="pl">Greenowie w wielkim mieście 3</title>
+    <title lang="xx">Big City Greens 3</title>
+    <sub-title lang="pl">Wieczór quizów/ Złe dziecko</sub-title>
+    <desc lang="pl">Rodzina Cricketa Greena przeprowadziła się ze wsi do wielkiego miasta. Ich próby dostosowania się do nowego otoczenia dostarczają wielu śmiesznych sytuacji.</desc>
+    <date>2021</date>
+    <category lang="pl">serial animowany</category>
+    <episode-num system="onscreen">S3E66</episode-num>
   </programme>
   <programme channel="SONY.MAX.HD.uk" start="20261227115900 +0000" stop="20261227144400 +0000">
     <title lang="en">Befikre</title>
@@ -41559,6 +41369,16 @@
       <value>U</value>
     </rating>
   </programme>
+  <programme channel="B4U.Movies.uk" start="20261228141400 +0000" stop="20261228172000 +0000">
+    <title lang="en">Mast</title>
+    <desc lang="en">Kittu is madly in love with Malika, an actress, and travels to her house in Mumbai from Pune after his father scolds him for his decreasing exam scores.</desc>
+    <category lang="en">Movie</category>
+    <category lang="en">Romance</category>
+    <icon src="https://images.metadata.sky.com/pd-image/199c7274-4fb8-449a-9bca-f647a581874c/16-9" />
+    <rating system="UK">
+      <value>U</value>
+    </rating>
+  </programme>
   <programme channel="B4U.Music.uk" start="20261227133000 +0000" stop="20261227153000 +0000">
     <title lang="en">Aawaaz De Kahan Hai</title>
     <desc lang="en">Compilation of classic hit Hindi film songs.</desc>
@@ -43239,6 +43059,21 @@
       <value>AL</value>
     </rating>
   </programme>
+  <programme channel="National.Geographic.HD.us2" start="20261228141100 +0000" stop="20261228144300 +0000">
+    <title lang="en">Animal Genius: Teamwork</title>
+    <desc lang="en">Liz Bonnin travels to Africa's Kalahari Desert to witness the teamwork of meerkats and to the beaches of Mexico as sea turtles hatch in unison.</desc>
+    <date>2024</date>
+    <category lang="en">Special</category>
+    <category lang="en">Science</category>
+    <icon src="http://dtil.tmsimg.com/assets/p28070839_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
   <programme channel="VH1.HD.us2" start="20261227140000 +0000" stop="20261227150000 +0000">
     <title lang="en">America's Funniest Home Videos</title>
     <sub-title lang="en">The Teen Scene, Two-Fers, and Kids Who Stink at Hide and Seek</sub-title>
@@ -44043,18 +43878,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261227135500 +0000" stop="20261227142000 +0000" channel="TLC.HD.za">
-    <title lang="en">Neighborhood Watch</title>
-    <sub-title lang="en">Couples, Caught On Camera</sub-title>
-    <desc lang="en">'S1/E6 - Couples, Caught On Camera'. Relationships may begin with romance, but now that cameras are always watching, it can be seen what couple life is like once the honeymoon is over.</desc>
-    <category lang="en">Shows</category>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/739161_NeighbourhoodWatch.jpg" />
-    <episode-num system="onscreen">S1E6</episode-num>
-    <rating system="ZA">
-      <value>PG</value>
-    </rating>
-  </programme>
   <programme start="20261227142000 +0000" stop="20261227151000 +0000" channel="TLC.HD.za">
     <title lang="en">Most Extreme Humans</title>
     <sub-title lang="en">Hair Today, Gone Tomorrow?</sub-title>
@@ -44694,25 +44517,6 @@
     <category lang="en">Sport</category>
     <category lang="en">Athletics</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/738161_SCH_ATH.png" />
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261227135500 +0000" stop="20261227141500 +0000" channel="Disney.Channel.za">
-    <title lang="en">Lab Rats: Elite Force</title>
-    <sub-title lang="en">Sheep-shifting</sub-title>
-    <desc lang="en">'S1/E15 - Sheep-shifting'. Oliver opts out of the traditiional Halloween pranks.</desc>
-    <credits>
-      <actor>Bradley Steven Perry</actor>
-      <actor>Jake Short</actor>
-      <actor>Kelli Berglund</actor>
-      <actor>Paris Berelc</actor>
-      <actor>William Brent</actor>
-    </credits>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/22090_lab_rats_elite_force_logo.jpg" />
-    <episode-num system="onscreen">S1E15</episode-num>
     <rating system="ZA">
       <value>Family</value>
     </rating>
@@ -45660,19 +45464,6 @@
     <category lang="en">Adventure</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/400923_Miraculous_Tales_of_Ladybug__Cat_Noir.jpg" />
     <episode-num system="onscreen">S6E141</episode-num>
-    <rating system="ZA">
-      <value>Family</value>
-    </rating>
-  </programme>
-  <programme start="20261227134500 +0000" stop="20261227141000 +0000" channel="Disney.Junior.za">
-    <title lang="en">Sofia The First</title>
-    <sub-title lang="en">Blue Ribbon Bunny</sub-title>
-    <desc lang="en">'S1/E8 - Blue Ribbon Bunny'. Sofia and Amber in the village. Sofia's magic plant.</desc>
-    <category lang="en">Kids</category>
-    <category lang="en">Animated</category>
-    <category lang="en">Fantasy</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/203304_sofiathefirst_s2ep32.jpg" />
-    <episode-num system="onscreen">S1E8</episode-num>
     <rating system="ZA">
       <value>Family</value>
     </rating>
@@ -46895,6 +46686,32 @@
     <category lang="en">Animated</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/406904_Bluey_S3.jpg" />
     <episode-num system="onscreen">S3E120</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261228141000 +0000" stop="20261228141500 +0000" channel="Disney.Junior.za">
+    <title lang="en">Bluey</title>
+    <sub-title lang="en">Pizza Girls</sub-title>
+    <desc lang="en">'S3/E122 - Pizza Girls'. Bluey and Bingo make mud pizzas.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animated</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/406904_Bluey_S3.jpg" />
+    <episode-num system="onscreen">S3E122</episode-num>
+    <rating system="ZA">
+      <value>Family</value>
+    </rating>
+  </programme>
+  <programme start="20261228141500 +0000" stop="20261228142500 +0000" channel="Disney.Junior.za">
+    <title lang="en">Bluey</title>
+    <sub-title lang="en">Tina</sub-title>
+    <desc lang="en">'S3/E124 - Tina'. Meet Bluey and Bingo's giant, invisible friend, Tina.</desc>
+    <category lang="en">Kids</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animated</category>
+    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/406904_Bluey_S3.jpg" />
+    <episode-num system="onscreen">S3E124</episode-num>
     <rating system="ZA">
       <value>Family</value>
     </rating>
