@@ -1,10 +1,11 @@
 import gzip
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 SOURCE_GZ = "epg_ripper_ALL_SOURCES1.gz"
 OUTPUT_XML = "filtered_epg.xml"
 OUTPUT_GZ = "filtered_epg.xml.gz"
+HOURS = 24
 
 SUFFIXES = (".in", ".uk", ".hk", ".us", ".us2", ".au", ".za", ".al", ".pl", ".no", ".my", ".ie")
 
@@ -257,6 +258,15 @@ def clean_id(cid: str) -> str:
     return cid
 
 
+def parse_xmltv_time(ts: str):
+    ts = ts.strip()
+    if len(ts) >= 20:
+        return datetime.strptime(ts[:20], "%Y%m%d%H%M%S %z")
+    if len(ts) >= 14:
+        return datetime.strptime(ts[:14], "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+    return None
+
+
 CHANNELS = {}
 for line in CHANNELS_TEXT.splitlines():
     parts = line.strip().split(None, 1)
@@ -265,12 +275,15 @@ for line in CHANNELS_TEXT.splitlines():
 
 
 def main():
+    now = datetime.now(timezone.utc)
+    cutoff = now + timedelta(hours=HOURS)
+
     with gzip.open(SOURCE_GZ, "rb") as f:
         root = ET.parse(f).getroot()
 
     out = ET.Element("tv", {
         "generator-info-name": "filtered_epg",
-        "date": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
+        "date": now.strftime("%Y%m%d%H%M%S +0000"),
     })
 
     matched = set()
@@ -283,9 +296,15 @@ def main():
             ET.SubElement(ch, "icon", {"src": CHANNELS[cid]})
             out.append(ch)
 
+    prog_count = 0
     for prog in root.findall("programme"):
-        if clean_id(prog.get("channel", "")) in matched:
+        if clean_id(prog.get("channel", "")) not in matched:
+            continue
+        start = parse_xmltv_time(prog.get("start", ""))
+        stop = parse_xmltv_time(prog.get("stop", ""))
+        if start and stop and stop > now and start < cutoff:
             out.append(prog)
+            prog_count += 1
 
     tree = ET.ElementTree(out)
     ET.indent(tree, space="  ")
@@ -294,7 +313,7 @@ def main():
     with open(OUTPUT_XML, "rb") as fin, gzip.open(OUTPUT_GZ, "wb") as fout:
         fout.write(fin.read())
 
-    print(f"Done: {len(matched)}/{len(CHANNELS)} channels matched -> {OUTPUT_GZ}")
+    print(f"Done: {len(matched)}/{len(CHANNELS)} channels, {prog_count} programmes ({HOURS}h) -> {OUTPUT_GZ}")
 
 
 if __name__ == "__main__":
