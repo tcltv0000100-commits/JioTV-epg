@@ -259,9 +259,9 @@ def clean_id(cid: str) -> str:
 
 
 def parse_xmltv_time(ts: str):
-    ts = ts.strip()
-    if len(ts) >= 20:
-        return datetime.strptime(ts[:20], "%Y%m%d%H%M%S %z")
+    ts = ts.strip().replace(" ", "")
+    if len(ts) >= 19 and ts[14] in "+-":
+        return datetime.strptime(ts[:19], "%Y%m%d%H%M%S%z")
     if len(ts) >= 14:
         return datetime.strptime(ts[:14], "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
     return None
@@ -313,7 +313,10 @@ def main():
     with open(OUTPUT_XML, "rb") as fin, gzip.open(OUTPUT_GZ, "wb") as fout:
         fout.write(fin.read())
 
+    missing = sorted(set(CHANNELS) - matched)
     print(f"Done: {len(matched)}/{len(CHANNELS)} channels, {prog_count} programmes ({HOURS}h) -> {OUTPUT_GZ}")
+    if missing:
+        print(f"Missing ({len(missing)}): {', '.join(missing)}")
 
 
 if __name__ == "__main__":
