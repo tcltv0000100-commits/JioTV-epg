@@ -4,7 +4,7 @@ import io
 import sys
 import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageFilter
 
 try:
     import cairosvg
@@ -15,24 +15,17 @@ except ImportError:
 FILTER_SCRIPT = Path("filter_epg.py")
 OUTPUT_DIR = Path("logos")
 
+# Every single logo will be saved as an exact 512x512 crisp pure-white PNG
 CANVAS_SIZE = 512
 SUPERSAMPLE = 2
-PADDING_RATIO = 0.11
-
+PADDING_RATIO = 0.04          # Tight 4% margin so logos fill 92% width (like TLC HD / Star Movies HD)
 WHITE_BG = (255, 255, 255)
-WHITE_BORDER = (224, 229, 236)
-CHARCOAL = (28, 35, 48)       # crisp dark color for all-white logos on white bg
-OUTLINE_COLOR = (30, 38, 52)  # dark outline for mixed color + white-text logos
-
-CORNER_RADIUS = 56
-BORDER_WIDTH = 3
+TEXT_DARK = (17, 24, 39)      # Crisp near-black charcoal for faint white text on white bg
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-# Embedded original clean source URLs so rebuilding works even after
-# filter_epg.py already points to GitHub raw logos/*.png links.
 ORIGINAL_LOGOS = {
     '9x.jalwa.in': 'https://jiotv.catchup.cdn.jio.com/dare_images/images/9X_Jalwa.png',
     '9x.jhakaas.in': 'https://jiotv.catchup.cdn.jio.com/dare_images/images/9x_Jhakaas.png',
@@ -169,12 +162,29 @@ def download_bytes(url: str) -> bytes:
         return resp.read()
 
 
-def classify_logo(img: Image.Image) -> str:
-    """Returns one of:
-    - 'NORMAL': looks crisp directly on white background
-    - 'ALL_WHITE': monochrome white logo -> recolor to crisp charcoal on white
-    - 'MIXED_WHITE_EDGE': colorful logo with white text/edges -> add dark outline + soft shadow on white
-    """
+def trim_margins(img: Image.Image) -> Image.Image:
+    # 1. Trim transparent padding
+    alpha = img.split()[3]
+    bbox = alpha.getbbox()
+    if bbox:
+        img = img.crop(bbox)
+
+    # 2. Trim solid white outer padding ONLY if the image is opaque (no transparency)
+    #    so white text on transparent logos is never cropped away.
+    alpha_min, _ = img.split()[3].getextrema()
+    if alpha_min >= 250:
+        rgb_only = img.convert("RGB")
+        diff = ImageChops.difference(rgb_only, Image.new("RGB", img.size, WHITE_BG))
+        diff_gray = diff.convert("L").point(lambda p: 255 if p > 18 else 0)
+        wbbox = diff_gray.getbbox()
+        if wbbox:
+            img = img.crop(wbbox)
+    return img
+
+
+def has_white_text_on_transparency(img: Image.Image) -> bool:
+    """Detect transparent logos whose text/edges are white or very light grey
+    (like National Geographic, Nat Geo Wild, Star Gold text, etc.)."""
     sample = img.copy()
     sample.thumbnail((160, 160), Image.Resampling.BILINEAR)
     w, h = sample.size
@@ -185,7 +195,6 @@ def classify_logo(img: Image.Image) -> str:
     colorful = 0
     edge_total = 0
     edge_white = 0
-    lum_sum = 0.0
 
     for y in range(h):
         for x in range(w):
@@ -195,132 +204,110 @@ def classify_logo(img: Image.Image) -> str:
             visible += 1
             lum = 0.299 * r + 0.587 * g + 0.114 * b
             sat = max(r, g, b) - min(r, g, b)
-            lum_sum += lum
-
-            is_very_light = (lum >= 210 and sat <= 40)
-            if is_very_light:
+            is_light = (lum >= 200 and sat <= 42)
+            if is_light:
                 bright += 1
             if sat >= 45:
                 colorful += 1
 
-            touches_transparent = (x == 0 or y == 0 or x == w - 1 or y == h - 1)
-            if not touches_transparent:
+            touches_trans = (x == 0 or y == 0 or x == w - 1 or y == h - 1)
+            if not touches_trans:
                 for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                     if px[x + dx, y + dy][3] < 80:
-                        touches_transparent = True
+                        touches_trans = True
                         break
-            if touches_transparent:
+            if touches_trans:
                 edge_total += 1
-                if is_very_light:
+                if is_light:
                     edge_white += 1
 
     if visible == 0:
-        return "NORMAL"
+        return False
 
-    avg_lum = lum_sum / visible
     bright_ratio = bright / visible
     colorful_ratio = colorful / visible
     edge_white_ratio = (edge_white / edge_total) if edge_total else 0.0
 
-    # Pure monochrome white logo (almost no color, mostly bright)
-    if colorful_ratio < 0.06 and bright_ratio >= 0.55 and avg_lum >= 200:
-        return "ALL_WHITE"
-
-    # Colored/mixed logo with white text directly touching transparency
-    if edge_white_ratio >= 0.25 and bright_ratio >= 0.10:
-        return "MIXED_WHITE_EDGE"
-
-    return "NORMAL"
+    # Pure white or white-text + small colored accent (e.g. Nat Geo yellow rectangle)
+    if colorful_ratio < 0.22 and bright_ratio >= 0.35:
+        return True
+    # Colored logo where a noticeable share of outer strokes/text is white
+    if edge_white_ratio >= 0.18 and bright_ratio >= 0.10:
+        return True
+    return False
 
 
-def recolor_to_charcoal(img: Image.Image) -> Image.Image:
-    """Turn monochrome white logo into crisp dark charcoal while preserving smooth alpha."""
-    alpha = img.split()[3]
-    dark = Image.new("RGBA", img.size, (*CHARCOAL, 255))
-    dark.putalpha(alpha)
-    return dark
+def darken_white_text_only(img: Image.Image) -> Image.Image:
+    """Convert ONLY white/light-grey pixels touching transparency (or overall white text)
+    to crisp near-black charcoal, keeping all real brand colors untouched."""
+    rgba = img.convert("RGBA")
+    px = rgba.load()
+    w, h = rgba.size
+    dr, dg, db = TEXT_DARK
+
+    # First check if logo is mostly white + small accent: darken all light pixels cleanly
+    sample = rgba.copy()
+    sample.thumbnail((120, 120), Image.Resampling.BILINEAR)
+    spx = sample.load()
+    sw, sh = sample.size
+    vis = 0
+    col = 0
+    for y in range(sh):
+        for x in range(sw):
+            r, g, b, a = spx[x, y]
+            if a < 50:
+                continue
+            vis += 1
+            if (max(r, g, b) - min(r, g, b)) >= 45:
+                col += 1
+    mostly_neutral = (vis > 0 and (col / vis) < 0.35)
+
+    if mostly_neutral:
+        for y in range(h):
+            for x in range(w):
+                r, g, b, a = px[x, y]
+                if a < 20:
+                    continue
+                lum = 0.299 * r + 0.587 * g + 0.114 * b
+                sat = max(r, g, b) - min(r, g, b)
+                if lum >= 185 and sat <= 45:
+                    px[x, y] = (dr, dg, db, a)
+        return rgba
+
+    # For colorful logos with white outer text (e.g. colored icon + white 'HD'):
+    # darken ONLY white pixels that are NOT trapped inside a solid dark/colored box.
+    # Flood-fill from outer transparent borders through light pixels to avoid touching
+    # white letters inside a red/blue/black logo badge.
+    visited = bytearray(w * h)
+    stack = []
+    for y in range(h):
+        for x in range(w):
+            if x == 0 or y == 0 or x == w - 1 or y == h - 1:
+                if px[x, y][3] < 80:
+                    visited[y * w + x] = 1
+                    stack.append((x, y))
+    while stack:
+        cx, cy = stack.pop()
+        for nx, ny in ((cx - 1, cy), (cx + 1, cy), (cx, cy - 1), (cx, cy + 1)):
+            if 0 <= nx < w and 0 <= ny < h:
+                idx = ny * w + nx
+                if visited[idx]:
+                    continue
+                r, g, b, a = px[nx, ny]
+                if a < 80:
+                    visited[idx] = 1
+                    stack.append((nx, ny))
+                else:
+                    lum = 0.299 * r + 0.587 * g + 0.114 * b
+                    sat = max(r, g, b) - min(r, g, b)
+                    if lum >= 195 and sat <= 45:
+                        visited[idx] = 1
+                        px[nx, ny] = (dr, dg, db, a)
+                        stack.append((nx, ny))
+    return rgba
 
 
-def add_contrast_outline_and_shadow(img: Image.Image) -> Image.Image:
-    """Add tight dark outline + subtle soft drop shadow behind transparent logo
-    so white text pops cleanly on a 100% white background."""
-    pad = 14
-    nw, nh = img.width + pad * 2, img.height + pad * 2
-    base = Image.new("RGBA", (nw, nh), (0, 0, 0, 0))
-    base.paste(img, (pad, pad), mask=img.split()[3])
-
-    alpha = base.split()[3]
-
-    # Soft drop shadow
-    shadow_alpha = alpha.filter(ImageFilter.GaussianBlur(radius=5))
-    shadow_alpha = shadow_alpha.point(lambda p: int(p * 0.45))
-    shadow = Image.new("RGBA", (nw, nh), (15, 23, 42, 255))
-    shadow.putalpha(shadow_alpha)
-
-    # Tight dark outline (dilate alpha mask)
-    outline_alpha = alpha.filter(ImageFilter.MaxFilter(size=7))
-    outline_alpha = outline_alpha.point(lambda p: int(min(255, p * 0.90)))
-    outline = Image.new("RGBA", (nw, nh), (*OUTLINE_COLOR, 255))
-    outline.putalpha(outline_alpha)
-
-    combined = Image.new("RGBA", (nw, nh), (0, 0, 0, 0))
-    combined.alpha_composite(shadow, dest=(0, 3))
-    combined.alpha_composite(outline)
-    combined.alpha_composite(base)
-    return combined
-
-
-def make_white_box_card(logo_rgba: Image.Image, mode: str) -> Image.Image:
-    big = CANVAS_SIZE * SUPERSAMPLE
-    radius = CORNER_RADIUS * SUPERSAMPLE
-    bw = BORDER_WIDTH * SUPERSAMPLE
-
-    # Every single logo gets a 100% solid white rounded-border card
-    card = Image.new("RGB", (big, big), WHITE_BG)
-    draw = ImageDraw.Draw(card)
-    margin = int(bw * 1.5)
-    draw.rounded_rectangle(
-        [margin, margin, big - margin - 1, big - margin - 1],
-        radius=radius,
-        fill=WHITE_BG,
-        outline=WHITE_BORDER,
-        width=bw,
-    )
-
-    if mode == "ALL_WHITE":
-        logo_rgba = recolor_to_charcoal(logo_rgba)
-
-    max_inner = int(big * (1.0 - 2 * PADDING_RATIO))
-    orig_w, orig_h = logo_rgba.size
-    if orig_w <= 0 or orig_h <= 0:
-        return card.resize((CANVAS_SIZE, CANVAS_SIZE), Image.Resampling.LANCZOS)
-
-    scale = min(max_inner / orig_w, max_inner / orig_h)
-    new_w = max(1, int(round(orig_w * scale)))
-    new_h = max(1, int(round(orig_h * scale)))
-
-    resized = logo_rgba.resize((new_w, new_h), Image.Resampling.LANCZOS)
-
-    # Gently sharpen only if source logo had to be upscaled
-    if scale > 1.35:
-        rgb = resized.convert("RGB").filter(
-            ImageFilter.UnsharpMask(radius=1.2, percent=95, threshold=3)
-        )
-        resized = Image.merge("RGBA", (*rgb.split(), resized.split()[3]))
-
-    if mode == "MIXED_WHITE_EDGE":
-        resized = add_contrast_outline_and_shadow(resized)
-        if resized.width > max_inner or resized.height > max_inner:
-            resized.thumbnail((max_inner, max_inner), Image.Resampling.LANCZOS)
-
-    offset_x = (big - resized.width) // 2
-    offset_y = (big - resized.height) // 2
-    card.paste(resized, (offset_x, offset_y), mask=resized.split()[3])
-
-    return card.resize((CANVAS_SIZE, CANVAS_SIZE), Image.Resampling.LANCZOS)
-
-
-def to_white_box_png(raw: bytes, url: str):
+def to_clean_white_png(raw: bytes, url: str):
     is_svg = (
         url.lower().split("?")[0].endswith(".svg")
         or raw.lstrip()[:200].lower().startswith((b"<svg", b"<?xml"))
@@ -338,14 +325,38 @@ def to_white_box_png(raw: bytes, url: str):
     if img.mode != "RGBA":
         img = img.convert("RGBA")
 
-    alpha = img.split()[3]
-    bbox = alpha.getbbox()
-    if bbox:
-        img = img.crop(bbox)
+    img = trim_margins(img)
 
-    mode = classify_logo(img)
-    card = make_white_box_card(img, mode=mode)
-    return card, mode
+    fixed_mode = "CLEAN"
+    if has_white_text_on_transparency(img):
+        img = darken_white_text_only(img)
+        fixed_mode = "DARKENED_TEXT"
+
+    # Supersampled pure white flat square (no fake grey border, maximum crispness)
+    big = CANVAS_SIZE * SUPERSAMPLE
+    canvas = Image.new("RGB", (big, big), WHITE_BG)
+
+    max_inner = int(big * (1.0 - 2 * PADDING_RATIO))
+    ow, oh = img.size
+    if ow > 0 and oh > 0:
+        scale = min(max_inner / ow, max_inner / oh)
+        nw = max(1, int(round(ow * scale)))
+        nh = max(1, int(round(oh * scale)))
+        resized = img.resize((nw, nh), Image.Resampling.LANCZOS)
+
+        # Gentle sharpening for crisp letters on TV screens
+        if scale > 1.2:
+            rgb = resized.convert("RGB").filter(
+                ImageFilter.UnsharpMask(radius=1.1, percent=105, threshold=2)
+            )
+            resized = Image.merge("RGBA", (*rgb.split(), resized.split()[3]))
+
+        ox = (big - nw) // 2
+        oy = (big - nh) // 2
+        canvas.paste(resized, (ox, oy), mask=resized.split()[3])
+
+    out = canvas.resize((CANVAS_SIZE, CANVAS_SIZE), Image.Resampling.LANCZOS)
+    return out, fixed_mode
 
 
 def main():
@@ -365,13 +376,12 @@ def main():
     lines = [ln.strip() for ln in m.group(2).splitlines() if ln.strip()]
 
     updated_lines = []
-    counts = {"NORMAL": 0, "ALL_WHITE": 0, "MIXED_WHITE_EDGE": 0, "FAIL": 0}
+    counts = {"CLEAN": 0, "DARKENED_TEXT": 0, "FAIL": 0}
 
     for line in lines:
         parts = line.split(" ", 1)
         ch_id = parts[0]
         current_url = parts[1].strip() if len(parts) > 1 else ""
-
         source_url = ORIGINAL_LOGOS.get(ch_id) or current_url
         if not source_url:
             updated_lines.append(ch_id)
@@ -382,10 +392,9 @@ def main():
 
         try:
             raw = download_bytes(source_url)
-            card, mode = to_white_box_png(raw, source_url)
+            card, mode = to_clean_white_png(raw, source_url)
             card.save(out_path, format="PNG", optimize=True)
             counts[mode] += 1
-
             if repo_raw_base:
                 new_url = f"{repo_raw_base}/{OUTPUT_DIR.name}/{out_name}"
                 updated_lines.append(f"{ch_id} {new_url}")
@@ -404,9 +413,8 @@ def main():
         print(f"filter_epg.py updated with {repo_raw_base}/{OUTPUT_DIR.name}/ URLs")
 
     print(
-        f"\nDONE (100% WHITE CARDS): {counts['NORMAL']} normal, "
-        f"{counts['ALL_WHITE']} recolored-charcoal, "
-        f"{counts['MIXED_WHITE_EDGE']} outlined, "
+        f"\nDONE: {counts['CLEAN']} clean, "
+        f"{counts['DARKENED_TEXT']} darkened-text, "
         f"{counts['FAIL']} failed (total {len(lines)})"
     )
 
