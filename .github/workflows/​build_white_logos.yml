@@ -1,0 +1,34 @@
+name: Build White Background Logos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-logos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pillow cairosvg
+
+      - name: Convert all logos to white background
+        env:
+          REPO_RAW_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+        run: python make_white_logos.py
+
+      - name: Commit logos and updated filter_epg.py
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add logos/ filter_epg.py
+          git diff --cached --quiet || (git commit -m "Add solid white background logos" && git push)
