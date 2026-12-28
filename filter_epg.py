@@ -16,211 +16,211 @@ HOURS_AHEAD = 24
 # ==============================
 
 CHANNELS_TEXT = """
-9x.jalwa.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9X_Jalwa.png
+9x.jalwa.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/9x.jalwa.in.png
 
-9x.jhakaas.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9x_Jhakaas.png
+9x.jhakaas.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/9x.jhakaas.in.png
 
-9xm.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9XM.png
+9xm.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/9xm.in.png
 
-9x.tashan.in https://jiotv.catchup.cdn.jio.com/dare_images/images/9X_Tashan.png
+9x.tashan.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/9x.tashan.in.png
 
-aaj.tak.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Aaj_Tak.png
+aaj.tak.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/aaj.tak.in.png
 
-and.flix.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Flix_HD.png
+and.flix.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/and.flix.hd.in.png
 
-and.pictures.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Pictures_HD.png
+and.pictures.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/and.pictures.hd.in.png
 
-And.Prive.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_Prive_HD.png
+And.Prive.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/And.Prive.HD.in.png
 
-and.tv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/And_TV_HD.png
+and.tv.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/and.tv.hd.in.png
 
-and.xplorhd.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDXPLOR_HD/images/LOGO_HD/LOGO_HD_image.png
+and.xplorhd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/and.xplorhd.in.png
 
-animal.planet.hd.world.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Animal_Planet_HD.png
+animal.planet.hd.world.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/animal.planet.hd.world.in.png
 
-b4u.kadak.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png
+b4u.kadak.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/b4u.kadak.in.png
 
-b4u.movies.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Movies.png
+b4u.movies.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/b4u.movies.in.png
 
-b4u.music.in https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Music.png
+b4u.music.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/b4u.music.in.png
 
-big.magic.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Big_Magic.png
+big.magic.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/big.magic.in.png
 
-cartoon.network.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Cartoon_Network_Hindi.png
+cartoon.network.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/cartoon.network.in.png
 
-cn.hd+.english.in https://jiotv.catchup.cdn.jio.com/dare_images/images/CN_HD_English.png
+cn.hd+.english.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/cn.hd_.english.in.png
 
-Colors.Cineplex.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Color_Cineplex_HD.png
+Colors.Cineplex.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/Colors.Cineplex.HD.in.png
 
-colors.cineplex.superhits.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Rishtey_Cineplex.png
+colors.cineplex.superhits.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/colors.cineplex.superhits.in.png
 
-colors.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_HD.png
+colors.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/colors.hd.in.png
 
-colors.infinity.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Infinity_HD.png
+colors.infinity.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/colors.infinity.hd.in.png
 
-colors.rishtey.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Rishtey.png
+colors.rishtey.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/colors.rishtey.in.png
 
-colors.super.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Super.png
+colors.super.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/colors.super.in.png
 
-dangal.2.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL_2/images/LOGO_HD/image.png
+dangal.2.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/dangal.2.in.png
 
-dangal.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Dangal.png
+dangal.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/dangal.in.png
 
-dd.sports.in https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Sports.png
+dd.sports.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/dd.sports.in.png
 
-dhoom.music.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png
+dhoom.music.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/dhoom.music.in.png
 
-discovery.hd.world.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_HD_World.png
+discovery.hd.world.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/discovery.hd.world.in.png
 
-discovery.kids.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Kids_2.png
+discovery.kids.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/discovery.kids.in.png
 
-discovery.science.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Science.png
+discovery.science.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/discovery.science.in.png
 
-discovery.turbo.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Turbo.png
+discovery.turbo.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/discovery.turbo.in.png
 
-disney.channel.in https://jiotvimages.cdn.jio.com/dare_images/images/Disney_Channel.png
+disney.channel.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/disney.channel.in.png
 
-disney.junior.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR/images/LOGO_HD/image.png
+disney.junior.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/disney.junior.in.png
 
-eurosports.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png
+eurosports.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/eurosports.hd.in.png
 
-food.food.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Food_Food.png
+food.food.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/food.food.in.png
 
-history.tv18.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png
+history.tv18.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/history.tv18.hd.in.png
 
-hungama.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HUNGAMA/images/LOGO_HD/image.png
+hungama.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/hungama.in.png
 
-india.tv.in https://jiotv.catchup.cdn.jio.com/dare_images/images/India_TV.png
+india.tv.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/india.tv.in.png
 
-Sony.Max.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png
+Sony.Max.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/Sony.Max.HD.in.png
 
-mn+.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/MNPLUS.png
+mn+.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/mn_.hd.in.png
 
-mnx.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now2_HD.png
+mnx.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/mnx.hd.in.png
 
-movies.now.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png
+movies.now.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/movies.now.in.png
 
-Movies.Now.HD.in https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png
+Movies.Now.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/Movies.Now.HD.in.png
 
-mtv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/MTV_HD_Plus.png
+mtv.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/mtv.hd.in.png
 
-mtv.in https://jiotv.catchup.cdn.jio.com/dare_images/images/MTV.png
+mtv.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/mtv.in.png
 
-nat.geo.wild.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Nat_Geo_Wild_HD.png
+nat.geo.wild.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/nat.geo.wild.hd.in.png
 
-national.geographic.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/National_Geographic_HD.png
+national.geographic.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/national.geographic.hd.in.png
 
-nick.hd+.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_HD_Plus.png
+nick.hd+.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/nick.hd_.in.png
 
-nick.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Hindi.png
+nick.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/nick.in.png
 
-nick.jr.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Junior.png
+nick.jr.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/nick.jr.in.png
 
-pogo.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Hindi.png
+pogo.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/pogo.in.png
 
-romedy.now.in https://jiotvimages.cdn.jio.com/dare_images/images/Romedy_Now_HD.png
+romedy.now.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/romedy.now.in.png
 
-sab.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png
+sab.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sab.hd.in.png
 
-set.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png
+set.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/set.hd.in.png
 
-showbox.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png
+showbox.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/showbox.in.png
 
-sonic.nickelodeon.in https://jiotv.catchup.cdn.jio.com/dare_images/images/sonic_Hindi.png
+sonic.nickelodeon.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sonic.nickelodeon.in.png
 
-sony.bbc.earth.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png
+sony.bbc.earth.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.bbc.earth.hd.in.png
 
-sony.max.1.in https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png
+sony.max.1.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.max.1.in.png
 
-sony.max.2.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png
+sony.max.2.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.max.2.in.png
 
-sony.pal.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png
+sony.pal.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.pal.in.png
 
-sony.pix.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png
+sony.pix.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.pix.hd.in.png
 
-sony.sab.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB.png
+sony.sab.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.sab.in.png
 
-sony.sports.ten.1.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_HD.png
+sony.sports.ten.1.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.sports.ten.1.hd.in.png
 
-sony.sports.ten.2.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten2_HD.png
+sony.sports.ten.2.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.sports.ten.2.hd.in.png
 
-sony.sports.ten.3.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten3_HD.png
+sony.sports.ten.3.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.sports.ten.3.hd.in.png
 
-sony.sports.ten.5.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Six_HD.png
+sony.sports.ten.5.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.sports.ten.5.hd.in.png
 
-sony.wah.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png
+sony.wah.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.wah.in.png
 
-sony.yay.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Yay_Hindi.png
+sony.yay.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sony.yay.in.png
 
-star.bharat.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Bharat_HD.png
+star.bharat.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.bharat.hd.in.png
 
-Star.Gold.2.HD.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png
+Star.Gold.2.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/Star.Gold.2.HD.in.png
 
-star.gold.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold.png
+star.gold.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.gold.in.png
 
-star.gold.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png
+star.gold.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.gold.hd.in.png
 
-star.gold.romance.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Romance.png
+star.gold.romance.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.gold.romance.in.png
 
-star.gold.select.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png
+star.gold.select.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.gold.select.hd.in.png
 
-star.gold.thrills.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Thrills.png
+star.gold.thrills.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.gold.thrills.in.png
 
-star.movies.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_HD.png
+star.movies.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.movies.hd.in.png
 
-star.movies.select.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png
+star.movies.select.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.movies.select.hd.in.png
 
-star.plus.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus_HD.png
+star.plus.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.plus.hd.in.png
 
-star.sports.1.hd.hindi.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1.png
+star.sports.1.hd.hindi.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.1.hd.hindi.in.png
 
-star.sports.1.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1.png
+star.sports.1.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.1.hd.in.png
 
-star.sports.2.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_2.png
+star.sports.2.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.2.hd.in.png
 
-star.sports.2.hindi.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Sports18_1_HD.png
+star.sports.2.hindi.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.2.hindi.hd.in.png
 
-star.sports.3.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png
+star.sports.3.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.3.in.png
 
 star.sports.first.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_FIRST/images/LOGO_HD/LOGO_HD_image.png
 
-star.sports.khel.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sports18_Khel.png
+star.sports.khel.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.khel.in.png
 
-star.sports.select.1.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_1.png
+star.sports.select.1.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.select.1.hd.in.png
 
-star.sports.select.2.hd.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_Select_2.png
+star.sports.select.2.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.sports.select.2.hd.in.png
 
-star.utsav.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav.png
+star.utsav.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.utsav.in.png
 
-star.utsav.movies.in https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png
+star.utsav.movies.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.utsav.movies.in.png
 
-tlc.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TLC_HD_World.png
+tlc.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/tlc.hd.in.png
 
-Travelxp.HD.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_HD.png
+Travelxp.HD.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/Travelxp.HD.in.png
 
-tv9.kannada.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Karnataka.png
+tv9.kannada.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/tv9.kannada.in.png
 
-tv9.marathi.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Maharashtra.png
+tv9.marathi.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/tv9.marathi.in.png
 
-zee.action.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Action.png
+zee.action.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.action.in.png
 
-zee.anmol.cinema.2.in https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Ganga.png
+zee.anmol.cinema.2.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.anmol.cinema.2.in.png
 
-zee.anmol.cinema.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Anmol_Cinema.png
+zee.anmol.cinema.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.anmol.cinema.in.png
 
-zee.anmol.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Anmol.png
+zee.anmol.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.anmol.in.png
 
-zee.bollywood.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Classic.png
+zee.bollywood.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.bollywood.in.png
 
-zee.cinema.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Cinema_HD.png
+zee.cinema.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.cinema.hd.in.png
 
-zee.classic.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Classic_SD.png
+zee.classic.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.classic.in.png
 
-zee.tv.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_TV_HD.png
+zee.tv.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zee.tv.hd.in.png
 
-zing.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zing.png
+zing.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zing.in.png
 
-zoom.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png
+zoom.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/zoom.in.png
 
 skysp.cricket.in https://media.info/i/lf/0/1507600280/1134.png
 
@@ -228,33 +228,33 @@ astro.cricket.in https://i.ibb.co/TgcnKsz/Astro-Cricket.png
 
 Astro.Cricket.my https://i.ibb.co/TgcnKsz/Astro-Cricket.png
 
-foxcricket.in https://upload.wikimedia.org/wikipedia/en/f/f4/Fox_Cricket_Logo.png
+foxcricket.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/foxcricket.in.png
 
-willow.cricket.hd.in https://static.epg.best/us/WillowCricket.us.png
+willow.cricket.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/willow.cricket.hd.in.png
 
-willow.xtra.in https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-xtra-us.png
+willow.xtra.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/willow.xtra.in.png
 
 supersport.school.hd.in http://billu.xyz/logos2/supersports_cricket.jpg
 
-mastiii.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Mastiii.png
+mastiii.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/mastiii.in.png
 
-music.india.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png
+music.india.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/music.india.in.png
 
-baby.tv.english.(gb,en).in https://upload.wikimedia.org/wikipedia/pt/c/ca/Baby_TV.png
+baby.tv.english.(gb,en).in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/baby.tv.english._gb_en_.in.png
 
-star.life.in https://upload.wikimedia.org/wikipedia/commons/6/63/Star_Life_%28India%29.svg
+star.life.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/star.life.in.png
 
-the.q.india.in https://jiotv.catchup.cdn.jio.com/dare_images/images/TheQIndia.png
+the.q.india.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/the.q.india.in.png
 
-goldmines.in https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png
+goldmines.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/goldmines.in.png
 
-haryana.beats.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Haryana_Beats.png
+haryana.beats.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/haryana.beats.in.png
 
-vh1.hd.in https://jiotv.catchup.cdn.jio.com/dare_images/images/VH1_HD.png
+vh1.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/vh1.hd.in.png
 
-bollywood.hd.in https://i.imgur.com/scDKOLS.png
+bollywood.hd.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/bollywood.hd.in.png
 
-sports.18.2.in https://jiotv.catchup.cdn.jio.com/dare_images/images/Sports18_Khel.png
+sports.18.2.in https://raw.githubusercontent.com/tcltv0000100-commits/JioTV-epg/main/logos/sports.18.2.in.png
 
 Sky.Sports.Cricket.HD.ie https://media.info/i/lf/0/1507600280/1134.png
 """
